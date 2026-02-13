@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Valentine Surprise for Samiksha 💘</title>
+
+<!-- Google Romantic Handwriting Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Sacramento&family=Satisfy&family=Marck+Script&display=swap" rel="stylesheet">
+
+<style>
+    body {
+        margin: 0;
+        background: #ffeff7;
+        overflow-x: hidden;
+        font-family: 'Dancing Script', cursive;
+    }
+
+    /* Loading Screen */
+    #loading {
+        position: fixed;
+        width: 100%;
+        height: 100%;
+        background: #ffb3d9;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        z-index: 9999;
+        animation: fadeOut 2s ease 3s forwards;
+        font-size: 2rem;
+        color: white;
+        font-family: 'Sacramento', cursive;
+    }
+
+    @keyframes fadeOut {
+        to { opacity: 0; visibility: hidden; }
+    }
+
+    /* Neon Name */
+    .name {
+        font-size: 3.5rem;
+        text-align: center;
+        margin-top: 40px;
+        color: #ff5fa2;
+        text-shadow: 0 0 15px #ff5fa2, 0 0 25px #ff99c8;
+        animation: glow 2s infinite alternate;
+        font-family: 'Satisfy', cursive;
+    }
+
+    @keyframes glow {
+        from { text-shadow: 0 0 10px #ff5fa2; }
+        to { text-shadow: 0 0 25px #ff99c8, 0 0 35px #ff66aa; }
+    }
+
+    /* Buttons */
+    .btns {
+        text-align: center;
+        margin-top: 30px;
+    }
+
+    button {
+        padding: 15px 30px;
+        font-size: 1.5rem;
+        border: none;
+        border-radius: 30px;
+        cursor: pointer;
+        margin: 10px;
+        font-family: 'Marck Script', cursive;
+        transition: 0.3s;
+    }
+
+    .yes { background: #ff66b2; color: white; }
+    .no { background: #ffb3d9; color: white; }
+
+    button:hover {
+        transform: scale(1.1);
+    }
+
+    /* Secret Message Box */
+    #secretMessage {
+        display: none;
+        text-align: center;
+        margin: 30px auto;
+        width: 90%;
+        padding: 20px;
+        border-radius: 20px;
+        background: white;
+        box-shadow: 0 0 15px pink;
+        font-size: 1.7rem;
+        font-family: 'Sacramento', cursive;
+        animation: fadeIn 1s ease-out;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Penguin */
+    .penguin {
+        width: 180px;
+        margin: auto;
+        display: none;
+    }
+
+    /* Love Meter */
+    .lovemeter-container {
+        width: 200px;
+        height: 300px;
+        margin: 40px auto;
+        background: white;
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: 0 0 20px pink;
+        display: none;
+        position: relative;
+    }
+
+    .hearts {
+        position: absolute;
+        bottom: 0;
+        width: 100%;
+        height: 0%;
+        background: pink;
+        animation: fillHearts 4s forwards;
+    }
+
+    @keyframes fillHearts {
+        from { height: 0%; }
+        to { height: 100%; }
+    }
+</style>
+
+</head>
+<body>
+
+<!-- Loading Screen -->
+<div id="loading">A surprise for Samiksha… 💘</div>
+
+<h1 class="name">Samiksha 💗</h1>
+
+<div class="btns">
+    <button class="yes" onclick="yesFun()">Yes 💘</button>
+    <button class="no" onclick="noFun()">No 💔</button>
+</div>
+
+<img src="https://i.imgur.com/8QfNO4P.png" class="penguin" id="penguin">
+
+<!-- Secret Message -->
+<div id="secretMessage">
+    💘 *My Dearest Samiksha…*  
+    <br><br>
+    Your beauty outshines every wonder of this world…
+    <br><br>
+    🌸 **Taj Mahal** bows to the purity of your heart  
+    🌸 **Colosseum** stands weaker than your strength  
+    🌸 **Petra** fades beside the depth in your eyes  
+    🌸 **Great Wall of China** is nothing compared to the love you give  
+    🌸 **Christ the Redeemer** can’t match your kindness  
+    🌸 **Machu Picchu** hides mysteries—but none as beautiful as your smile  
+    🌸 **Chichén Itzá** glows, but never like your soul  
+    <br><br>
+    💗 *You are my 8th wonder… the most precious one.*  
+</div>
+
+<!-- Love Meter -->
+<div class="lovemeter-container" id="meterBox">
+    <div class="hearts"></div>
+</div>
+
+<script>
+function yesFun() {
+    document.getElementById("penguin").style.display = "block";
+    document.getElementById("penguin").src = "https://i.imgur.com/hyW4oJM.gif"; // happy penguin
+    document.getElementById("secretMessage").style.display = "block";
+    document.getElementById("meterBox").style.display = "block";
+}
+
+function noFun() {
+    document.getElementById("penguin").style.display = "block";
+    document.getElementById("penguin").src = "https://i.imgur.com/zdP6d0H.gif"; // crying penguin
+}
+</script>
+
+</body>
+</html>
